@@ -32,7 +32,7 @@
   \Moved to main branch, and saw that the local folder now doesn't show those files, since they are in another branch 
   \Used "git merge <branch-name>" inside main branch to merge the other branch into it and now those files show up again in the local folder
 
-# Step 5: Pushing to remote repository
+# Step 5: Pushing to remote repository\
   \Created ssh key by "ssh-keygen -t ed25519 -C <email-address>" command
   \Uploaded that public key to github
   \Added private key by "ssh-add ~/.ssh/id_ed25519" command
