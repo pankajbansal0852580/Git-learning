@@ -51,3 +51,30 @@ https://www.youtube.com/watch?v=hQcFE0RD0cQ&t=3654s
   To push that updated reverted version, do a git commit before it
 
 AND THAT'S IT!! CONGRATS ON LEARNNG TO USE GIT!
+
+
+Some useful git commands
+#git init	Initialize a new Git repository
+#git clone URL	Copy an existing remote repository locally
+#git status	Show working-tree and staging status
+#git add file	Stage a specific file
+#git add .	Stage changes in the current directory
+#git commit -m "message"	Save staged changes as a commit
+#git log	View commit history
+#git log --oneline	Compact commit history
+#git diff	View unstaged changes
+#git diff --staged	View staged changes
+#git branch	List local branches
+#git switch branch	Switch branches
+#git switch -c branch	Create and switch to a branch
+#git merge branch	Merge a branch into the current branch
+#git fetch	Download remote updates without integrating them
+#git pull	Fetch and integrate remote changes
+git push	Upload local commits to a remote
+#git remote -v	Display configured remote repositories
+#git stash	Temporarily save uncommitted changes
+#git stash pop	Reapply stashed changes and remove the stash entry
+#git restore file	Discard unstaged changes in a file
+#git reset	Move HEAD and optionally change staging
+#git revert COMMIT	Create a new commit that reverses an earlier commit
+#git cherry-pick COMMIT	Apply a particular commit onto the current branch
